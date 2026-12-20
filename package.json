@@ -1,0 +1,11 @@
+{
+  "name": "pens-tui",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "workspaces": ["substrate", "kit", "compat", "theme"],
+  "scripts": {
+    "test": "bun test",
+    "doctor": "bun run scripts/doctor.ts"
+  }
+}
